@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIF-C01 Study Hub · AWS Certified AI Practitioner</title>
+<meta name="description" content="Personal study notes, cheat sheets and practice questions for the AWS Certified AI Practitioner (AIF-C01) exam.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Study hub</p>
+    <h1>AWS Certified AI Practitioner <span class="code">AIF-C01</span></h1>
+    <p class="lede">My notes, cheat sheets and practice questions while preparing for the exam.</p>
+    <nav class="toc">
+      <a href="#exam">Exam</a>
+      <a href="#domains">Domains</a>
+      <a href="#services">Services</a>
+      <a href="#concepts">Concepts</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#resources">Resources</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="exam">
+  <h2>Exam at a glance</h2>
+  <div class="stats">
+    <div class="stat"><span class="num">65</span><span class="lbl">questions (50 scored, 15 unscored)</span></div>
+    <div class="stat"><span class="num">90</span><span class="lbl">minutes</span></div>
+    <div class="stat"><span class="num">700</span><span class="lbl">passing score (scale 100–1000)</span></div>
+    <div class="stat"><span class="num">$100</span><span class="lbl">USD exam fee</span></div>
+  </div>
+  <p class="note">Question types: multiple choice, multiple response, ordering, matching and case study. Always confirm the current details in the <a href="https://aws.amazon.com/certification/certified-ai-practitioner/" target="_blank" rel="noopener">official exam page and exam guide</a>.</p>
+</section>
+
+<section id="domains">
+  <h2>Exam domains</h2>
+  <p class="muted">Tick off topics as you study them. Your progress is saved in this browser.</p>
+  <div class="progress"><div id="progress-bar"></div></div>
+  <p id="progress-text" class="muted small"></p>
+  <div id="domain-list"></div>
+</section>
+
+<section id="services">
+  <h2>AWS services cheat sheet</h2>
+  <input id="svc-filter" type="search" placeholder="Filter services… (e.g. text, bias, PII)">
+  <table class="svc">
+    <thead><tr><th>Service</th><th>What it does</th><th>Exam cue</th></tr></thead>
+    <tbody id="svc-body"></tbody>
+  </table>
+</section>
+
+<section id="concepts">
+  <h2>Key concepts</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>Types of ML</h3>
+      <ul>
+        <li><b>Supervised:</b> labeled data, used for classification and regression.</li>
+        <li><b>Unsupervised:</b> unlabeled data, used for clustering, anomaly detection and dimensionality reduction.</li>
+        <li><b>Reinforcement:</b> an agent learns from rewards and penalties.</li>
+        <li><b>Self-supervised:</b> how foundation models are pre-trained on unlabeled data.</li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>Customizing a foundation model (cheapest to costliest)</h3>
+      <ol>
+        <li><b>Prompt engineering:</b> zero-shot, few-shot, chain-of-thought.</li>
+        <li><b>RAG:</b> retrieves your documents at query time. No retraining, and data stays fresh.</li>
+        <li><b>Fine-tuning:</b> trains on <i>labeled</i> prompt/response pairs.</li>
+        <li><b>Continued pre-training:</b> trains on <i>unlabeled</i> domain data.</li>
+      </ol>
+    </article>
+    <article class="card">
+      <h3>Inference parameters</h3>
+      <ul>
+        <li><b>Temperature:</b> lower is more deterministic, higher is more creative.</li>
+        <li><b>Top-p / Top-k:</b> limit which tokens can be sampled.</li>
+        <li><b>Max tokens:</b> caps the length of the response.</li>
+        <li><b>Stop sequences:</b> strings that end generation.</li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>Evaluation metrics</h3>
+      <ul>
+        <li><b>Classification:</b> accuracy, precision, recall, F1, AUC-ROC, confusion matrix.</li>
+        <li><b>Regression:</b> MAE, MSE, RMSE, R².</li>
+        <li><b>ROUGE:</b> summarization.</li>
+        <li><b>BLEU:</b> translation.</li>
+        <li><b>BERTScore:</b> semantic similarity.</li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>Model fit</h3>
+      <ul>
+        <li><b>Overfitting:</b> good on training data, poor on new data (high variance). Fix with more data, regularization or early stopping.</li>
+        <li><b>Underfitting:</b> poor everywhere (high bias). Fix with a more complex model or better features.</li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>SageMaker inference options</h3>
+      <ul>
+        <li><b>Real-time:</b> low latency, persistent endpoint.</li>
+        <li><b>Serverless:</b> intermittent traffic, tolerates cold starts.</li>
+        <li><b>Asynchronous:</b> large payloads and long processing, queued.</li>
+        <li><b>Batch transform:</b> scores a whole dataset offline, no endpoint.</li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>Generative AI terms</h3>
+      <ul>
+        <li><b>Token:</b> a chunk of text the model processes. Models are priced per token.</li>
+        <li><b>Embedding:</b> a numeric vector that captures meaning, stored in a vector DB.</li>
+        <li><b>Context window:</b> the maximum number of tokens the model can take in.</li>
+        <li><b>Hallucination:</b> a confident but false output. Reduce it with RAG and grounding.</li>
+        <li><b>Diffusion models</b> generate images. <b>Transformers</b> generate text.</li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>Prompt risks</h3>
+      <ul>
+        <li><b>Prompt injection:</b> instructions hidden in the input.</li>
+        <li><b>Jailbreaking:</b> getting around safety rules.</li>
+        <li><b>Prompt leaking:</b> exposing the system prompt.</li>
+        <li><b>Poisoning:</b> malicious training data.</li>
+        <li>Mitigate these with <b>Bedrock Guardrails</b>, input validation and least privilege.</li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>Responsible AI dimensions</h3>
+      <p>Fairness, explainability, privacy and security, safety, controllability, veracity and robustness, governance, transparency.</p>
+      <p class="small muted">Tools: SageMaker Clarify (bias and explainability), Model Monitor (drift), A2I (human review), Model Cards (documentation), Bedrock Guardrails.</p>
+    </article>
+    <article class="card">
+      <h3>Security and governance</h3>
+      <ul>
+        <li><b>Shared responsibility:</b> AWS secures the cloud, you secure what you put in it.</li>
+        <li><b>IAM</b> for least privilege, <b>KMS</b> for encryption, <b>PrivateLink / VPC endpoints</b> for private access.</li>
+        <li><b>CloudTrail</b> logs API calls. <b>Config</b> tracks resource configuration. <b>Audit Manager</b> collects audit evidence. <b>Artifact</b> provides compliance reports.</li>
+        <li><b>Macie</b> finds PII in S3. <b>Inspector</b> scans for vulnerabilities.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="quiz">
+  <h2>Practice quiz</h2>
+  <p class="muted">These are original practice questions, not real exam items. Pick an answer to see the explanation.</p>
+  <div class="quiz-bar">
+    <span id="quiz-score"></span>
+    <button id="quiz-reset" type="button">Reset quiz</button>
+  </div>
+  <ol id="quiz-list" class="quiz"></ol>
+</section>
+
+<section id="resources">
+  <h2>Resources</h2>
+  <ul class="links">
+    <li><a href="https://aws.amazon.com/certification/certified-ai-practitioner/" target="_blank" rel="noopener">Official exam page and exam guide</a></li>
+    <li><a href="https://skillbuilder.aws/" target="_blank" rel="noopener">AWS Skill Builder</a> (official practice question set and Exam Prep course)</li>
+    <li><a href="https://docs.aws.amazon.com/bedrock/" target="_blank" rel="noopener">Amazon Bedrock documentation</a></li>
+    <li><a href="https://docs.aws.amazon.com/sagemaker/" target="_blank" rel="noopener">Amazon SageMaker AI documentation</a></li>
+    <li><a href="https://aws.amazon.com/ai/responsible-ai/" target="_blank" rel="noopener">AWS Responsible AI</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="wrap muted small">
+  <p>Personal study notes by Cruz Marcos. Not affiliated with or endorsed by AWS.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
