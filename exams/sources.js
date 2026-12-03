@@ -196,4 +196,14 @@ window.SOURCES = {
   "docdb-vec": ["Amazon DocumentDB: vector search", "https://docs.aws.amazon.com/documentdb/latest/devguide/vector-search.html"],
   "neptune-an": ["What is Neptune Analytics?", "https://docs.aws.amazon.com/neptune-analytics/latest/userguide/what-is-neptune-analytics.html"],
   "iso42001": ["AWS: ISO/IEC 42001 FAQs", "https://aws.amazon.com/compliance/iso-42001-faqs/"],
+
+  // Added for exam 7
+  "budgets": ["AWS Budgets", "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html"],
+  "costexplorer": ["AWS Cost Explorer", "https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html"],
+  "cost-anomaly": ["AWS Cost Anomaly Detection", "https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html"],
+  "lambda-limits": ["AWS Lambda quotas", "https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html"],
+  "s3-gw": ["Gateway endpoints for Amazon S3", "https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html"],
+  "sts-caller": ["AWS STS: GetCallerIdentity", "https://docs.aws.amazon.com/STS/latest/APIReference/API_GetCallerIdentity.html"],
+  "br-graphrag": ["Knowledge Bases: GraphRAG with Neptune Analytics", "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-build-graphs.html"],
+  "br-titan-emb": ["Bedrock: Amazon Titan Embeddings models", "https://docs.aws.amazon.com/bedrock/latest/userguide/titan-embedding-models.html"],
 };

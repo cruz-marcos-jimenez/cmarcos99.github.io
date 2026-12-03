@@ -5,7 +5,7 @@ https://cruz-marcos-jimenez.github.io
 
 ## Pages
 - `index.html`: exam overview, domain checklist, services cheat sheet, key concepts
-- `exams.html`: practice exams (5 exams × 65 questions, plus a 40-question scenario set), with an exam mode (90-minute timer) and a practice mode (instant feedback)
+- `exams.html`: practice exams (6 exams × 65 questions, plus a 40-question scenario set), with an exam mode (90-minute timer) and a practice mode (instant feedback)
 
 ## Files
 - `exams/exam-N.js`: questions for each exam. Each question has a domain, its options, the correct answer, an explanation for **every** option, and its source key(s).
@@ -17,8 +17,9 @@ https://cruz-marcos-jimenez.github.io
 | Exam | Source |
 |---|---|
 | 1–3 | Original questions written from the AWS exam guide and documentation |
-| 4 | Adapted from the transcript `AIF-C01 Exam Questions 2026 - 40 Mock Questions With Explanations.txt` (with corrections) |
+| 4 | Adapted from the transcript `Transcript of AIF-C01 Exam Questions 2026 - 40 Mock Questions With Explanations.txt` (with corrections) |
 | 5–6 | Original questions written from the topics in the transcript `Transcript of AWS Certified AI Practitioner (AIF-C01) – Full Course to PASS the Certification Exam.txt` |
+| 7 | Original questions written from the topics in the transcript `Transcript of AWS AI Practitioner Full Course 2026 - Pass the Certification in One Video.txt` |
 
 Every question also cites official AWS documentation in `sources.js`.
 
