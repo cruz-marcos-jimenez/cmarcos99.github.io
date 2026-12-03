@@ -383,7 +383,7 @@
     x: ["Controllability is about having mechanisms to monitor and steer AI system behavior.",
         "Veracity and robustness is the AWS responsible AI dimension about producing correct outputs, even when inputs are unexpected or adversarial.",
         "Transparency is about helping stakeholders make informed choices about how they engage with an AI system.",
-        "Governance is about bringing responsible AI best practices into the AI supply chain, including providers and deployers."],
+        "Governance is about the policies, processes, and oversight for developing and using AI responsibly. It isn't specifically about correct outputs under adversarial inputs."],
     s: "rai" },
   { d: 4, q: "A healthcare regulator requires that every prediction from a risk model be easy to interpret and justify. Which modeling choice BEST supports this requirement?",
     o: ["A very deep neural network with millions of parameters", "An interpretable model such as logistic regression or a shallow decision tree", "A large language model with high temperature", "An ensemble of hundreds of opaque models"], a: 1,

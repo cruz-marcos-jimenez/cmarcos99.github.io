@@ -381,7 +381,7 @@
     o: ["Safety", "Fairness", "Governance", "Explainability"], a: 0,
     x: ["Safety is about preventing harmful system output and misuse, for example with content filters and guardrails.",
         "Fairness is about impacts on stakeholder groups.",
-        "Governance is about embedding responsible AI practices across the AI supply chain.",
+        "Governance is about the policies, processes, and oversight for developing and using AI responsibly, not specifically about preventing harmful output.",
         "Explainability is about understanding outputs."],
     s: "rai" },
   { d: 4, q: "A team wants to check whether a candidate LLM generates toxic content (for example, hateful or aggressive language) before deployment. Which built-in evaluation helps?",
