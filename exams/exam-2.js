@@ -373,7 +373,7 @@
     x: ["Fairness is about considering how an AI system affects different groups of stakeholders and avoiding unjust outcomes.",
         "Controllability is about mechanisms to monitor and steer AI behavior.",
         "Veracity and robustness are about correct outputs, even with unexpected inputs.",
-        "Governance is about the policies, processes, and oversight for developing and using AI responsibly, not specifically about impacts on stakeholder groups."],
+        "Governance is about incorporating best practices into the AI supply chain, including providers and deployers. It isn't specifically about impacts on stakeholder groups."],
     s: "rai" },
   { d: 4, q: "Before choosing a foundation model, a team wants to evaluate candidate models for toxicity and prompt stereotyping using built-in datasets. Which AWS capability supports this?",
     o: ["Foundation model evaluations in SageMaker Clarify", "AWS Config conformance packs", "Amazon Inspector", "AWS Artifact"], a: 0,
