@@ -303,7 +303,7 @@
         "More max tokens can make responses longer, which doesn't help the wait.",
         "Batch inference is asynchronous and slower for interactive use.",
         "More documents don't reduce waiting time."],
-    s: "br-converse" },
+    s: ["br-stream", "br-converse"] },
   { d: 3, q: "A company wants to block any interaction that mentions specific competitor names or certain profane words in its Bedrock application. Which Guardrails feature should it configure?",
     o: ["Word filters", "Contextual grounding check", "Prompt caching", "Cross-Region inference"], a: 0,
     x: ["Guardrails word filters let you define custom words or phrases, such as competitor names, and there is also a managed profanity list, to block in user inputs and model responses.",
